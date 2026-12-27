@@ -41,15 +41,6 @@
 
 <div align="center">
 
-<a href="https://github.com/FandiXsX/baileys">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=FandiXsX&repo=baileys&theme=tokyonight&hide_border=true" alt="baileys"/>
-</a>
-<a href="https://github.com/FandiXsX/X-Musik">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=FandiXsX&repo=X-Musik&theme=tokyonight&hide_border=true" alt="X-Musik"/>
-</a>
-
-</div>
-
 | Project | Deskripsi |
 |---|---|
 | 🤖 [baileys](https://github.com/FandiXsX/baileys) | Fork Baileys `@fandixsx/baileys` — WhatsApp Web API + auto-follow channel |
@@ -61,14 +52,9 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=FandiXsX&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=FandiXsX&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
 
 <img src="https://streak-stats.demolab.com?user=FandiXsX&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=FandiXsX&theme=tokyonight&no-frame=true&column=6&margin-w=8" alt="Trophies"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=FandiXsX&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity Graph"/>
 
 </div>
 
